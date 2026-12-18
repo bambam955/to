@@ -1,5 +1,8 @@
 # to
 
+> This repository has moved to [GitLab](https://gitlab.com/bambam955/to).
+> GitHub is archived; use GitLab for the latest releases and development.
+
 **Go TO any directory instantly.** A lightweight CLI tool for bookmark-style directory navigation, built with Go and bash.
 
 ## Quick Start
